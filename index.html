@@ -1,57 +1,75 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Up Page</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 
 <body>
 
-<div class="section-1"></div>
-<h2>This is not a real website! you need something like this to learn how website works and how to design a website.Sign up now to get started.</h2>    
-</div>
+  <div class="container">
+    <!-- LEFT SIDE IMAGE SECTION -->
+    <div class="image-section">
+      <img src="nate-rayfield.jpg" alt="A starry night picture by Nate Rayfield">
+    </div>
 
-<div class="section-2">
-  <h2>Let's do this</h2>
+    <!-- RIGHT SIDE CONTENT SECTION -->
+    <div class="content-section">
 
-  <div class="first-name">
-    <label for="first-name">First Name:</label><br>
-    <input type="text" id="first-name" name="first-name" placeholder="Enter your first name" required>
+      <div class="section-1">
+        <h2>
+          This is not a real website! You need something like this to learn how websites work and how to design one. 
+          <br><br>
+          Sign up now to get started.
+        </h2>
+      </div>
+
+      <div class="section-2">
+        <h2>Let's do this</h2>
+
+        <form>
+          <div class="input-group">
+            <label for="first-name">First Name</label>
+            <input type="text" id="first-name" name="first-name" placeholder="Enter your first name" required>
+          </div>
+
+          <div class="input-group">
+            <label for="last-name">Last Name</label>
+            <input type="text" id="last-name" name="last-name" placeholder="Enter your last name" required>
+          </div>
+
+          <div class="input-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+          </div>
+
+          <div class="input-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+          </div>
+
+          <div class="input-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" placeholder="Create a password" required>
+          </div>
+
+          <div class="input-group">
+            <label for="confirm-password">Confirm Password</label>
+            <input type="password" id="confirm-password" name="confirm-password" placeholder="Confirm your password" required>
+          </div>
+
+        </form>
+      </div>
+
+      <div class="section-3">
+        <button class="create-account">Create Account</button>
+        <p>Already have an account? <a href="#" class="login-link">Log in</a></p>
+      </div>
+
+    </div>
   </div>
 
-  <div class="last-name">
-    <label for="last-name">Last Name:</label><br>
-    <input type="text" id="last-name" name="last-name" placeholder="Enter your last name" required>
-  </div>
-
-  <div class="email">
-    <label for="email">Email:</label><br>
-    <input type="email" id="email" name="email" placeholder="Enter your email" required>
-  </div>
-
-  <div class="phone-number">
-    <label for="phone">Phone Number:</label><br>
-    <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
-  </div>
-
-  <div class="password">
-    <label for="password">Password:</label><br>
-    <input type="password" id="password" name="password" placeholder="Create a password" required>
-  </div>
-
-  <div class="confirm-password">
-    <label for="confirm-password">Confirm Password:</label><br>
-    <input type="password" id="confirm-password" name="confirm-password" placeholder="Confirm your password" required>
-  </div>
-
-  <br>
-  <button type="submit">Sign Up</button>
-</div>
-
-<div  class="section-3">
-<button>Create Account</button>
-<p>Already have an accont?<p class="green"> log in.</p></p>
-</div>
 </body>
 </html>
